@@ -15,19 +15,6 @@
 - **Tooling FiveM**: peta satelit dan atlas, serta utilitas pengembangan untuk server.
 - **Aplikasi web**: dashboard dan sistem manajemen gudang.
 
-## Proyek publik pilihan
-
-| Proyek | Isi |
-| --- | --- |
-| [FxMapGenerator](https://github.com/Athernaa/FxMapGenerator) | Membuat peta satelit, atlas, dan jalan dari dunia server FiveM sebagai minimap in-game dan tile peta web. Satu file exe Windows. |
-| [Roxwood-Minimap](https://github.com/Athernaa/Roxwood-Minimap) | Peta atlas Roxwood berbasis Postal Minimap. |
-| [Unlimited-SVG](https://github.com/Athernaa/Unlimited-SVG) | Proyeksi dunia visual ke SVG. |
-| [code-scale-mcpv2](https://github.com/Athernaa/code-scale-mcpv2) | MCP yang mengindeks kode per simbol, agen AI hanya mengambil fungsi yang dibutuhkan sehingga biaya token turun. |
-| [nexcore-wms](https://github.com/Athernaa/nexcore-wms) | Sistem manajemen gudang (WMS). |
-| [SaaS-Admin-Dashboard](https://github.com/Athernaa/SaaS-Admin-Dashboard) | Dashboard admin SaaS. |
-| [pdm-EGG-Counting-Yolo8](https://github.com/Athernaa/pdm-EGG-Counting-Yolo8) | Penghitungan telur dengan YOLOv8. |
-| [Analisis Pola Spasial Gempa Bumi](https://github.com/Athernaa/Analisis-Pola-Spasial-dan-Karakteristik-Gempa-Bumi-Menggunakan-K-Means-Clustering) | Analisis pola spasial gempa dengan K-Means. |
-
 ## Teknologi
 
 <p>
