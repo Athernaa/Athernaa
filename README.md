@@ -1,21 +1,36 @@
 <h1 align="center">Zakki Maulana</h1>
 
 <p align="center">
-  Developer dari Yogyakarta, Indonesia. Banyak membangun server dan tooling FiveM,<br>
-  dan sesekali aplikasi web, sistem gudang (WMS), serta eksperimen data / computer vision.
+  Software developer based in Yogyakarta, Indonesia.<br>
+  FiveM / Qbox server engineering, native desktop tooling, and full-stack web apps.
 </p>
 
 <p align="center">
   <a href="https://instagram.com/zakkimaulan4"><img src="https://img.shields.io/badge/Instagram-zakkimaulan4-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
-## Yang sedang saya kerjakan
+## About
 
-- **FiveM / Qbox**: resource server roleplay (Lua, ox_lib, NUI Svelte/React), sistem ekonomi, pekerjaan, HP, dan UI in-game.
-- **Tooling FiveM**: peta satelit dan atlas, serta utilitas pengembangan untuk server.
-- **Aplikasi web**: dashboard dan sistem manajemen gudang.
+I spend most of my time building and running a production FiveM roleplay server, from gameplay systems and economy to the in-game UI, and the tooling around it. Outside of that I build web products and occasionally data and computer vision projects.
 
-## Teknologi
+## What I build
+
+**FiveM / Qbox server engineering**
+- Gameplay resources in Lua (cfx Lua 5.4) on top of Qbox, ox_lib and ox_inventory: jobs, crafting, restaurants and POS, garages, robberies, medical and police systems, phone apps.
+- In-game interfaces with NUI (Svelte, React, Tailwind) and 3D world UI through DUI.
+- Server-side authority, anti-abuse validation, and performance work aimed at hundreds of concurrent players.
+- Production operations: Git-based deploys to a VPS, database migrations, and log pipelines.
+
+**Developer tooling**
+- Map generation for FiveM: satellite, atlas and road maps as in-game minimaps and web tiles.
+- Native Rust desktop apps for staff and admin workflows, and editors for game content such as emotes.
+- MCP servers that index code by symbol, so AI coding agents fetch only what they need.
+
+**Web and data**
+- Dashboards and warehouse management systems (WMS) with Next.js, React and Tailwind.
+- Computer vision with YOLOv8 and spatial analysis with K-Means clustering in Python.
+
+## Tech stack
 
 <p>
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" alt="Lua">
